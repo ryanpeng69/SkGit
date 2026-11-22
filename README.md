@@ -22,13 +22,12 @@ No git installation required, suitable for both local host and host providers.
 Syntax of SkGit are registered using [SKR](https://github.com/ShaneBeee/SkriptRegistration),
 which requires [Skript](https://github.com/SkriptLang/Skript) of version `2.15` or above.
 
-Server version depends on [Skript](https://github.com/SkriptLang/Skript) version,
-the least requirement for `2.15` is `1.21`.
+Dialog feature is in PaperMC `1.21.7` so it's the least requirement of SkGit.
 
 Tested minecraft versions: `1.21.11`, `26.3`
 
 TLDR:
-- `PaperMC 1.21+` (any version that supports the skript version)
+- `PaperMC 1.21.7+`
 - `Skript 2.15+`
 
 ## Documentations

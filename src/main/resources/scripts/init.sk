@@ -1,0 +1,10 @@
+options:
+    git_directory: root # root | "path/to/the/directory"
+    remote_name: "origin"
+    uri: "https://github.com/USERNAME/REPOSITORY.git" # e.g. "https://github.com/ryanpeng69/SkGit.git"
+on load:
+    set {-git} to git of repo at {@git_directory}
+    if {-git} is not set:
+        git init at {@git_directory}
+    set {-git} to git of repo at {@git_directory}
+    set remotes of {-git} to remote named {@remote_name} with uri {@uri}

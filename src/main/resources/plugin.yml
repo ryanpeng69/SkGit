@@ -4,7 +4,7 @@ prefix: SkGit
 version: '${version}'
 
 main: io.github.ryanpeng69.skgit.SkGit
-api-version: '1.21'
+api-version: '1.21.7'
 load: POSTWORLD
 depend: [Skript]
 

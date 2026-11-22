@@ -1,0 +1,12 @@
+# {-git} is from init.sk
+command listchanges:
+    permission: op
+    trigger:
+        loop added files of {-git}:
+            set {_c::%loop-value%} to " &a+ "
+        loop removed files of {-git}:
+            set {_c::%loop-value%} to " &c- "
+        loop changed files of {-git}:
+            set {_c::%loop-value%} to " &9✏ "
+        loop {_c::*}:
+            send "%loop-value%%loop-index%"

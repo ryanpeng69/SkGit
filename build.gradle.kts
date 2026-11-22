@@ -13,7 +13,7 @@ repositories {
 
 dependencies {
     implementation("org.bstats:bstats-bukkit:3.2.1")
-    compileOnly("io.papermc.paper:paper-api:1.21-R0.1-SNAPSHOT")
+    compileOnly("io.papermc.paper:paper-api:1.21.7-R0.1-SNAPSHOT")
     implementation("org.eclipse.jgit:org.eclipse.jgit:6.8.0.202311291450-r")
     compileOnly("com.github.SkriptLang:Skript:2.15.0")
     implementation("com.github.ShaneBeee:SkriptRegistration:1.5.0")

@@ -1,0 +1,8 @@
+# {-git} is from init.sk
+# Example Usage: /commitandpush add some features
+command commitandpush <string>:
+    permission: op
+    trigger:
+        {-git} add all
+        {-git} commit arg-1
+        {-git} push
