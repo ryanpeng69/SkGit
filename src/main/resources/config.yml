@@ -1,3 +1,4 @@
+# Path to credentials file (relative to server root or absolute)
 credentials_path: "plugins/SkGit/credentials.yml"
 log:
   # Whether to log actions such as commit, push, add, rm, etc.

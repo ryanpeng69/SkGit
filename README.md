@@ -38,7 +38,6 @@ For other information, see [wiki](https://github.com/ryanpeng69/SkGit/wiki).
 
 ## Future Features
 - Syntax
-    - GitHub Actions Generator
     - Git Events
 - Example scripts
 - Git GUI (maybe make Skript soft-depend)
