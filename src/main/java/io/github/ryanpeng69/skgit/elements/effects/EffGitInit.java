@@ -1,20 +1,18 @@
 package io.github.ryanpeng69.skgit.elements.effects;
 
+import ch.njol.skript.lang.Effect;
 import ch.njol.skript.lang.Expression;
 import ch.njol.skript.lang.SkriptParser.ParseResult;
-import ch.njol.skript.lang.Effect;
 import ch.njol.util.Kleenean;
 import com.github.shanebeee.skr.Registration;
 import io.github.ryanpeng69.skgit.SkGit;
 import org.bukkit.event.Event;
 import org.eclipse.jgit.api.Git;
-import org.eclipse.jgit.lib.Repository;
 import org.jetbrains.annotations.Nullable;
+
 import java.io.File;
 
 public class EffGitInit extends Effect {
-    static Repository lastRepository;
-
     public static void register(Registration reg) {
         reg.newEffect(EffGitInit.class,
                         "git init[ialize] [(to|at|in) (root [dir[ectory]]|[dir[ectory]] %-string%)]",
@@ -48,7 +46,7 @@ public class EffGitInit extends Effect {
         File repoDir = new File(dirString);
         if (!repoDir.isDirectory()) repoDir = repoDir.getParentFile();
         try (Git git = Git.init().setDirectory(repoDir.getCanonicalFile()).call()) {
-            lastRepository = git.getRepository();
+            SkGit.getInstance().setLastCreatedGitRepository(git.getRepository());
             SkGit.logAction("Successfully initialized git repository at: "+
                     git.getRepository().getDirectory().getAbsolutePath());
         } catch (Exception e) {
@@ -62,9 +60,5 @@ public class EffGitInit extends Effect {
             return "git init in directory "+this.targetDirectory.toString(event, debug);
         }
         return "git init";
-    }
-
-    public static Repository getLastRepository() {
-        return lastRepository;
     }
 }

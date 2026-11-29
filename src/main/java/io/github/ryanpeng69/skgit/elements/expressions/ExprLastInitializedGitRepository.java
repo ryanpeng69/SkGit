@@ -5,7 +5,7 @@ import ch.njol.skript.lang.SkriptParser;
 import ch.njol.skript.lang.util.SimpleExpression;
 import ch.njol.util.Kleenean;
 import com.github.shanebeee.skr.Registration;
-import io.github.ryanpeng69.skgit.elements.effects.EffGitInit;
+import io.github.ryanpeng69.skgit.SkGit;
 import org.bukkit.event.Event;
 import org.eclipse.jgit.lib.Repository;
 import org.jetbrains.annotations.Nullable;
@@ -27,7 +27,7 @@ public class ExprLastInitializedGitRepository extends SimpleExpression<Repositor
 
     @Override
     protected Repository @Nullable [] get(Event event) {
-        return new Repository[]{EffGitInit.getLastRepository()};
+        return new Repository[]{SkGit.getInstance().getLastCreatedGitRepository()};
     }
 
     @Override

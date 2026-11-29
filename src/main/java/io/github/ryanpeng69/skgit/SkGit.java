@@ -8,6 +8,7 @@ import org.bstats.bukkit.Metrics;
 import com.github.shanebeee.skr.Registration;
 import org.bukkit.configuration.file.FileConfiguration;
 import org.bukkit.plugin.java.JavaPlugin;
+import org.eclipse.jgit.lib.Repository;
 
 import java.io.File;
 import java.io.InputStream;
@@ -19,6 +20,7 @@ public class SkGit extends JavaPlugin {
     private static SkGit instance;
     public static FileConfiguration config;
     Registration registration;
+    private Repository lastRepository;
 
     @Override
     public void onEnable() {
@@ -95,5 +97,12 @@ public class SkGit extends JavaPlugin {
         if (config.getBoolean("send_error.console")) instance.getLogger().severe(e);
         if (config.getBoolean("send_error.ops")) instance.getServer().broadcast(
                 Component.text("[SkGit] ERROR: "+e).color(NamedTextColor.RED), "op");
+    }
+
+    public void setLastCreatedGitRepository(Repository repository) {
+        lastRepository = repository;
+    }
+    public Repository getLastCreatedGitRepository() {
+        return lastRepository;
     }
 }

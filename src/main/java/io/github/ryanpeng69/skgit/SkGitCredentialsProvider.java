@@ -18,7 +18,7 @@ public class SkGitCredentialsProvider {
     public static void loadCredentials() {
         String credentialsPath = SkGit.config.getString("credentials_path", "");
         File credentialsFile = new File(credentialsPath);
-        if (!credentialsFile.isFile() || !credentialsFile.toPath().endsWith(".yml")) {
+        if (!credentialsFile.isFile() || !credentialsFile.getName().endsWith(".yml")) {
             credentialsFile = new File(SkGit.getInstance().getDataFolder(), "credentials.yml");
             SkGit.config.set("credentials_path", credentialsFile.getPath());
             SkGit.getInstance().saveConfig();

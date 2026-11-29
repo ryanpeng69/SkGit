@@ -54,7 +54,7 @@ public class EffGitClone extends Effect {
                 .setDirectory(repoDir.getCanonicalFile())
                 .setCredentialsProvider(SkGitCredentialsProvider.getProvider())
                 .call()) {
-            EffGitInit.lastRepository = git.getRepository();
+            SkGit.getInstance().setLastCreatedGitRepository(git.getRepository());
             SkGit.logAction("Successfully cloned "+gitURI+" to \""+
                     git.getRepository().getDirectory().getAbsolutePath());
         } catch (Exception e) {
