@@ -4,7 +4,7 @@ Frequently asked questions and common solutions.
 
 ## General Questions
 
-### What is SkGit?
+### What is SkGit? How does it work?
 SkGit is a Skript addon that provides Git version control functionality directly in Minecraft. It uses JGit (Java Git library) so no Git installation is required on the server.
 
 ### What Minecraft versions are supported?
@@ -16,7 +16,8 @@ SkGit is a Skript addon that provides Git version control functionality directly
 Skript 2.15+ (For SKR to work)
 
 ### Where can I download SkGit?
-- [Modrinth](https://modrinth.com/plugin/SkGit/versions)
+
+[//]: # (- [Modrinth]&#40;https://modrinth.com/plugin/SkGit/versions&#41;)
 - [GitHub](https://github.com/ryanpeng69/SkGit/releases)
 
 ---
@@ -30,6 +31,7 @@ Skript 2.15+ (For SKR to work)
 2. Use **Java 21+**
 3. Ensure **Skript 2.15+** is installed
 4. Check console for specific error messages
+5. Update SkGit to the latest version
 
 ### Plugin doesn't create config.yml
 **Cause**: The server didn't restart or filesystem issue.

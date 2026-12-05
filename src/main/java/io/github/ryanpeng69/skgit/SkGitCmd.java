@@ -43,12 +43,14 @@ public class SkGitCmd {
                     }
                     sender.sendRichMessage("<gray><st>                                                                ");
                     sender.sendRichMessage("  <click:open_url:'https://github.com/ryanpeng69/SkGit'><yellow>GitHub<reset>" +
-                            " <gray>| </gray>" +
-                            "<click:open_url:'https://modrinth.com/plugin/SkGit'><yellow>Modrinth<reset>" +
+//                            " <gray>| </gray>" +
+//                            "<click:open_url:'https://modrinth.com/plugin/SkGit'><yellow>Modrinth<reset>" +
                             " <gray>| </gray>" +
                             "<click:open_url:'https://skdocs.org/docs?addon=SkGit'><yellow>SkDocs<reset>" +
                             " <gray>| </gray>" +
-                            "<click:open_url:'https://skripthub.net/docs/?addon=SkGit'><yellow>SkriptHub<reset>"
+                            "<click:open_url:'https://skripthub.net/docs/?addon=SkGit'><yellow>SkriptHub<reset>" +
+                            " <gray>| </gray>" +
+                            "<click:open_url:'https://docs.skunity.com/syntax/search/addon:SkGit'><yellow>skUnity<reset>"
                     );
                     sender.sendRichMessage("<gray><st>                                                                ");
                     return 1;

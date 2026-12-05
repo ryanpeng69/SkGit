@@ -18,7 +18,11 @@ Welcome to the **SkGit** wiki! SkGit is a [Skript](https://github.com/SkriptLang
 
 [![SkDocsViewTheDocs](https://skdocs.org/viewdocs.png)](https://skdocs.org/?addon=SkGit)
 [![SkriptHubViewTheDocs](https://skripthub.net/static/addon/ViewTheDocsButton.png)](https://skripthub.net/docs/?addon=SkGit)
-[![Available on Modrinth](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg)](https://modrinth.com/plugin/SkGit)
+<a href="https://docs.skunity.com/syntax/search/addon:SkGit">
+    <img src="https://docs.skunity.com/skunity/library/Docs/Assets/assets/images/buttons/v2/get-the-syntax-black.png" width=210 alt="description">
+</a>
+
+[//]: # ([![Available on Modrinth]&#40;https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg&#41;]&#40;https://modrinth.com/plugin/SkGit&#41;)
 
 ---
 
@@ -26,7 +30,8 @@ Welcome to the **SkGit** wiki! SkGit is a [Skript](https://github.com/SkriptLang
 
 ### Installation
 
-1. Download from [Modrinth](https://modrinth.com/plugin/SkGit/versions) or [GitHub](https://github.com/ryanpeng69/SkGit/releases)
+[//]: # (1. Download from [Modrinth]&#40;https://modrinth.com/plugin/SkGit/versions&#41; or [GitHub]&#40;https://github.com/ryanpeng69/SkGit/releases&#41;)
+1. Download from [GitHub](https://github.com/ryanpeng69/SkGit/releases&#41)
 2. Place the JAR in your `plugins` folder
 3. Restart the server
 
@@ -61,10 +66,10 @@ git clone "https://github.com/username/repo.git" to "plugins/MyRepo"
 #### Basic Workflow
 
 ```python
-# Initialize or clone first
+# Initialize a Git Repository
 git init
 
-# Add files (use directory name to add all files recursively)
+# Add files to INDEX (i.e. staging area) (use directory name to add all files recursively)
 {_git} add "plugins/Skript/scripts"
 
 # Commit changes
@@ -92,8 +97,7 @@ set {_git} to git of {_repo}
 ## Support
 
 - **Issues**: [GitHub Issues](https://github.com/ryanpeng69/SkGit/issues)
-- **Discord**: [SkUnity Discord](https://discord.gg/EuB8kMDuGJ)
-- **Documentation**: [SkDocs](https://skdocs.org/docs?addon=SkGit) | [SkriptHub](https://skripthub.net/docs/?addon=SkGit)
+- **Documentation**: [SkDocs](https://skdocs.org/docs?addon=SkGit) | [SkriptHub](https://skripthub.net/docs/?addon=SkGit) | [skUnity](https://docs.skunity.com/syntax/search/addon:SkGit)
 
 ## License
 

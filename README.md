@@ -6,7 +6,11 @@
 
 [![SkDocsViewTheDocs](https://skdocs.org/viewdocs.png)](https://skdocs.org/?addon=SkGit)
 [![SkriptHubViewTheDocs](https://skripthub.net/static/addon/ViewTheDocsButton.png)](https://skripthub.net/docs/?addon=SkGit)
-[![skUnityViewTheDocs](https://docs.skunity.com/skunity/library/Docs/Assets/assets/images/buttons/v2/get-the-syntax-black.png)](https://docs.skunity.com/syntax/search/addon:SkGit)
+<a href="https://docs.skunity.com/syntax/search/addon:SkGit">
+    <img src="https://docs.skunity.com/skunity/library/Docs/Assets/assets/images/buttons/v2/get-the-syntax-black.png" width=210 alt="description">
+</a>
+
+[//]: # ([![Available on Modrinth]&#40;https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg&#41;]&#40;https://modrinth.com/plugin/SkGit&#41;)
 
 # <img src="https://cdn.modrinth.com/data/Po4umx0G/fbe514aa6cb56c32169734ad4e0999f8c7f48765.png" alt="Icon" width="30"> SkGit
 
@@ -34,8 +38,6 @@ For syntax documentation, see [SkDocs](https://skdocs.org/docs?addon=SkGit), [Sk
 For other information, see [wiki](https://github.com/ryanpeng69/SkGit/wiki).
 
 ## Future Features
-- Syntax
-    - Git Events
 - Git GUI (maybe make Skript soft-depend)
 
 ## Reviews

@@ -47,7 +47,7 @@ Comparison charts for SkGit syntaxes that are often confused.
 | **ours**            | `{_git} pull with strategy ours`               | Keeps local changes          | Auto-resolves: keep local  |
 | **theirs**          | `{_git} pull with strategy theirs`             | Keeps remote changes         | Auto-resolves: keep remote |
 
-> **WARNING**: `ours`/`theirs` strategies may cause you to lose files. Always commit work before pull.
+> **WARNING**: Pulling may cause you to lose files. Always commit work before pull.
 
 ---
 
@@ -72,7 +72,7 @@ Comparison charts for SkGit syntaxes that are often confused.
 | **Create branch** | `add "branch-name" to branches of {_git}` | Creates new branch at HEAD | Does NOT switch to it |
 | **Delete branch** | `remove "branch-name" from branches of {_git}` | Deletes local branch | Fails if not merged|
 
-> **Note**: To create AND switch in one step, use `git checkout -b "branch-name"`. The branches expression only manages branch references.
+> **Note**: To create and switch in one step, use `git checkout -b "branch-name"`. The branches expression only manages branch references.
 
 ---
 
