@@ -6,16 +6,13 @@
 
 [![SkDocsViewTheDocs](https://skdocs.org/viewdocs.png)](https://skdocs.org/?addon=SkGit)
 [![SkriptHubViewTheDocs](https://skripthub.net/static/addon/ViewTheDocsButton.png)](https://skripthub.net/docs/?addon=SkGit)
-[![Available on Modrinth](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg)
-](https://modrinth.com/plugin/SkGit)
+[![skUnityViewTheDocs](https://docs.skunity.com/skunity/library/Docs/Assets/assets/images/buttons/v2/get-the-syntax-black.png)](https://docs.skunity.com/syntax/search/addon:SkGit)
 
 # <img src="https://cdn.modrinth.com/data/Po4umx0G/fbe514aa6cb56c32169734ad4e0999f8c7f48765.png" alt="Icon" width="30"> SkGit
 
 SkGit is a [Skript](https://github.com/SkriptLang/Skript) addon that adds git support.
 
 No git installation required, suitable for both local host and host providers.
-
-### [Download on Modrinth :D](https://modrinth.com/plugin/SkGit/versions)
 
 ## Requirements
 
@@ -32,14 +29,13 @@ TLDR:
 
 ## Documentations
 
-For syntax documentation, see [SkDocs](https://skdocs.org/docs?addon=SkGit) or [SkriptHub](https://skripthub.net/docs/?addon=SkGit).
+For syntax documentation, see [SkDocs](https://skdocs.org/docs?addon=SkGit), [SkriptHub](https://skripthub.net/docs/?addon=SkGit), or [skUnity](https://docs.skunity.com/syntax/search/addon:SkGit).
 
 For other information, see [wiki](https://github.com/ryanpeng69/SkGit/wiki).
 
 ## Future Features
 - Syntax
     - Git Events
-- Example scripts
 - Git GUI (maybe make Skript soft-depend)
 
 ## Reviews
