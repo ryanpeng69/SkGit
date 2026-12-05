@@ -25,7 +25,7 @@ public class EffGitClone extends Effect {
                         git clone "https://github.com/ryanpeng69/SkGit.git"
                         git clone "https://github.com/ryanpeng69/SkGit.git" to "../SkGit/"
                         git clone "https://github.com/ryanpeng69/SkGit.git" to root""")
-                .since("1.0.1")
+                .since("1.1.0")
                 .register();
     }
 

@@ -125,9 +125,8 @@ git clone "https://github.com/username/repo.git" to "existing-folder"
    send untracked files of {_git}
    ```
 
-2. **Use native git `reflog`** (requires git CLI installed on server):
+2. **Use `reflog`**:
    ```bash
-   # Run in the repository directory
    git reflog
    git checkout HEAD@{1} -- <file-path>
    ```

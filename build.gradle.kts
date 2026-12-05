@@ -15,6 +15,7 @@ dependencies {
     implementation("org.bstats:bstats-bukkit:3.2.1")
     compileOnly("io.papermc.paper:paper-api:1.21.7-R0.1-SNAPSHOT")
     implementation("org.eclipse.jgit:org.eclipse.jgit:6.8.0.202311291450-r")
+    implementation("org.eclipse.jgit:org.eclipse.jgit.pgm:6.8.0.202311291450-r")
     compileOnly("com.github.SkriptLang:Skript:2.15.0")
     implementation("com.github.ShaneBeee:SkriptRegistration:1.5.0")
 }
@@ -50,6 +51,7 @@ tasks {
     }
 
     shadowJar {
+        mergeServiceFiles()
         relocate("com.github.shanebeee.skr", "io.github.ryanpeng69.skgit.libs.skr")
         relocate("org.eclipse.jgit", "io.github.ryanpeng69.skgit.libs.jgit")
         relocate("org.bstats", "io.github.ryanpeng69.skgit.libs.bstats")

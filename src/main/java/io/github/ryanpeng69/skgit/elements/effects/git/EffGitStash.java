@@ -27,7 +27,7 @@ public class EffGitStash extends Effect {
                         {_git} stash apply
                         {_git} stash drop
                         """)
-                .since("1.0.1")
+                .since("1.1.0")
                 .register();
     }
 

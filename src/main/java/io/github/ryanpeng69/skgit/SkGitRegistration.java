@@ -31,6 +31,7 @@ public class SkGitRegistration {
                 EffGitStash.register(registration);
             EffGitClone.register(registration);
             EffGitInit.register(registration);
+            EffRunGitCommand.register(registration);
 
         // Expressions
             // git
