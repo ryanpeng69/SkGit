@@ -5,7 +5,7 @@ Welcome to the **SkGit** wiki! SkGit is a [Skript](https://github.com/SkriptLang
 ## Requirements
 
 | Requirement | Version |
-|-------------|---------|
+|:-----------:|:-------:|
 | PaperMC | 1.21+ |
 | Skript | 2.15+ |
 | Java | 21+ |
