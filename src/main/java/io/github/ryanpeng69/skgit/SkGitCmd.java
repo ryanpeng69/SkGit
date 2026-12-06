@@ -37,7 +37,7 @@ public class SkGitCmd {
                     if (sender.hasPermission("op")) {
                         sender.sendRichMessage("<gray><st>                                                                ");
                         sender.sendRichMessage("  <click:run_command:'skgit reload'><gold>/skgit reload <yellow>Reloads config and credentials.");
-                        sender.sendRichMessage("  <click:run_command:'skgit examples'><gold>/skgit examples [<name>] <yellow>Lists or gets an example script of SkGit.");
+                        sender.sendRichMessage("  <click:run_command:'skgit examples'><gold>/skgit examples [<name>] <yellow>List or get example scripts of SkGit.");
                         sender.sendRichMessage("  <click:run_command:'skgit update'><gold>/skgit update <yellow>Checks for new updates.");
                         sender.sendRichMessage("  <click:run_command:'skgit gendocs'><gold>/skgit gendocs <yellow>Generates syntax documentation,");
                     }

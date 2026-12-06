@@ -44,11 +44,14 @@ public class SkGitRegistration {
                     ExprGitStatusRemoved.register(registration);
                     ExprGitStatusUntracked.register(registration);
                 ExprGitCommits.register(registration);
+                ExprGitDiff.register(registration);
+                ExprGitDiffFiles.register(registration);
                 ExprGitRemotes.register(registration);
                 ExprGitBranches.register(registration);
                 ExprGitRepo.register(registration);
             // gitcommit
                 ExprGitCommitAuthor.register(registration);
+                ExprGitCommitHash.register(registration);
                 ExprGitCommitMessage.register(registration);
                 ExprGitCommitTime.register(registration);
             // personident

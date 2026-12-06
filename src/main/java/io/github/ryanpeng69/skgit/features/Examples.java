@@ -12,7 +12,8 @@ import java.nio.file.StandardCopyOption;
 public enum Examples {
     INIT("scripts/init.sk", "Init", "Automatically initialize the repository if not found, save the git instance in {-git}, and setup remotes."),
     COMMIT_AND_PUSH("scripts/commitpush.sk", "Commit and Push", "Add all changed files, make a commit, and push to remote."),
-    LIST_CHANGES("scripts/listchanges.sk", "List Changes", "Show added, removed, and modified files.");
+    LIST_CHANGES("scripts/listchanges.sk", "List Changes", "Show added, removed, and modified files."),
+    CHECK_DIFF("scripts/checkdiff.sk", "Check Diff", "Check the difference between two commits.");
 
     public final String path;
     public final String name;

@@ -1,0 +1,78 @@
+# {-git} is from init.sk
+# Example usage:
+# /checkDiff *
+# /checkDiff README.md
+# /checkDiff README.md 46d7a3a0 05661a75
+# /checkDiffFiles
+# /checkDiffFiles 46d7a3a0 05661a75
+command checkDiff <string> [<text>]:
+    permission: op
+    trigger:
+        set {_commits::*} to parseCommits(arg-1)
+        send "===== CheckDiff ====="
+        send " Old: &7%{_commits::1}%"
+        send " New: &7%{_commits::2} ? "working tree"%"
+        send "=== Diff ==="
+        if arg-1 is "*":
+            send diff between {_commits::1} and {_commits::2} in {-git}
+        else:
+            send diff of arg-1 between {_commits::1} and {_commits::2} in {-git}
+command checkDiffFiles [<text>]:
+    permission: op
+    trigger:
+        set {_commits::*} to parseCommits(arg)
+        send "===== CheckDiffFiles ====="
+        send " Old: &7%{_commits::1}%"
+        send " New: &7%{_commits::2} ? "working tree"%"
+        send "=== DiffFiles ==="
+        loop added files between {_commits::1} and {_commits::2} in {-git}:
+            set {_c::%loop-value%} to " &a+ "
+        loop deleted files between {_commits::1} and {_commits::2} in {-git}:
+            set {_c::%loop-value%} to " &c- "
+        loop changed files between {_commits::1} and {_commits::2} in {-git}:
+            set {_c::%loop-value%} to " &9✏ "
+        loop {_c::*}:
+            send "%loop-value%%loop-index%"
+command checkDiffFilesAdded [<text>]:
+    permission: op
+    trigger:
+        set {_commits::*} to parseCommits(arg)
+        send "===== CheckDiffFilesAdded ====="
+        send " Old: &7%{_commits::1}%"
+        send " New: &7%{_commits::2} ? "working tree"%"
+        send "=== AddedFiles ==="
+        loop added files between {_commits::1} and {_commits::2} in {-git}:
+            send " &a+ %loop-value%"
+command checkDiffFilesDeleted [<text>]:
+    permission: op
+    trigger:
+        set {_commits::*} to parseCommits(arg)
+        send "===== CheckDiffFilesAdded ====="
+        send " Old: &7%{_commits::1}%"
+        send " New: &7%{_commits::2} ? "working tree"%"
+        send "=== AddedFiles ==="
+        loop deleted files between {_commits::1} and {_commits::2} in {-git}:
+            send " &c- %loop-value%"
+command checkDiffFilesModified [<text>]:
+    permission: op
+    trigger:
+        set {_commits::*} to parseCommits(arg)
+        send "===== CheckDiffFilesAdded ====="
+        send " Old: &7%{_commits::1}%"
+        send " New: &7%{_commits::2} ? "working tree"%"
+        send "=== AddedFiles ==="
+        loop modified files between {_commits::1} and {_commits::2} in {-git}:
+            send " &9✏ %loop-value%"
+local function parseCommits(arg: string) :: gitcommits:
+    set {_commits::*} to commits of {-git}
+    if at least one of:
+        {_arg} is not set
+        {_arg} is empty
+    then:
+        return {_commits::1}
+    set {_arg::*} to {_arg} split at " "
+    if size of {_arg::*} >= 2:
+        return (first element of ({_commits::*} where [input's id starts with {_arg::1}])) and (first element of ({_commits::*} where [input's id starts with {_arg::2}]))
+    if size of {_arg::*} is 1:
+        return first element of ({_commits::*} where [input's id starts with {_arg::1}])
+    return {_commits::2} and {_commits::1}

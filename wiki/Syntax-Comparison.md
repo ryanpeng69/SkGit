@@ -132,6 +132,24 @@ else:
 
 ---
 
+## Comparing Commit Diffs
+
+Use the commits expression to select two snapshots, then inspect either the changed paths or the full unified patch:
+
+```skript
+set {_commits::*} to commits of {_git}
+set {_new} to {_commits::1}
+set {_old} to {_commits::2}
+set {_files::*} to changed files between {_old} and {_new} in {_git}
+set {_created::*} to created files between {_old} and {_new} in {_git}
+set {_patch} to diff between {_old} and {_new} in {_git}
+set {_file patch} to diff between {_old} and {_new} in {_git} for file "src/Main.java"
+```
+
+The changed-files expression reports renamed files using their new path and deleted files using their old path. Use `created files between ...` (or `added files between ...`) to list only files added in the newer commit; renames are excluded. The file-specific diff matches either side of a rename and returns an empty patch if the selected path has no changes. If the newer commit value is null, these comparisons use the working tree instead, including staged and unstaged changes.
+
+---
+
 ## Other Pages
 
 * [Home](Home)

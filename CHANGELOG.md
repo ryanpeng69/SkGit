@@ -1,7 +1,11 @@
 ## 1.1.0
 - Parser Optimization
-- SkriptHub documentation
+- Documentation: SkriptHub, skUnity
 - New features:
-    - stash
+    - git clone
+    - run git command
+    - git checkout
+    - git stash
+    - git diff
+    - git commit hash
     - examples
-    - run command
