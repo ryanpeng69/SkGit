@@ -24,15 +24,9 @@ jobs:
           project: Po4umx0G
           name: ${{ github.event.release.name || github.event.release.tag_name }}
           version: ${{ github.event.release.tag_name }}
-          channel: release
+          channel: ${{ github.event.release.prerelease && 'beta' || 'release' }}
           changelog: ${{ github.event.release.body }}
-          dependencies: '[{"project_id":"xFNYAvMk","dependency_type":"required"}]'
+          dependencies: '[{"project_id":"xFNYAvMk","dependency_type":"required", "version_id": "86MBWYyK"}]'
           loaders: paper
-          game-versions: |
-            1.21.7
-            1.21.8
-            1.21.9
-            1.21.10
-            1.21.11
-            26.3
+          game-versions: ">=1.21.1"
           files: release-assets/*.jar

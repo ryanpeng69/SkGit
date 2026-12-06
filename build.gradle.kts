@@ -13,7 +13,7 @@ repositories {
 
 dependencies {
     implementation("org.bstats:bstats-bukkit:3.2.1")
-    compileOnly("io.papermc.paper:paper-api:1.21.7-R0.1-SNAPSHOT")
+    compileOnly("io.papermc.paper:paper-api:1.21-R0.1-SNAPSHOT")
     implementation("org.eclipse.jgit:org.eclipse.jgit:6.8.0.202311291450-r")
     implementation("org.eclipse.jgit:org.eclipse.jgit.pgm:6.8.0.202311291450-r")
     compileOnly("com.github.SkriptLang:Skript:2.15.0")
@@ -21,7 +21,7 @@ dependencies {
 }
 
 java {
-    toolchain.languageVersion = JavaLanguageVersion.of(25)
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
 }
 
 tasks {
@@ -33,8 +33,12 @@ tasks {
 
     register<xyz.jpenilla.runpaper.task.RunServer>("runServer26_3") {
         minecraftVersion("26.3")
+        javaLauncher.set(project.javaToolchains.launcherFor {
+            languageVersion.set(JavaLanguageVersion.of(25))
+        })
         runDirectory(file("run/26.3"))
         jvmArgs("-Xms2G", "-Xmx2G")
+
         pluginJars.from(shadowJar.flatMap { it.archiveFile })
     }
 

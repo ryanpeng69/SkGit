@@ -6,7 +6,7 @@ Welcome to the **SkGit** wiki! SkGit is a [Skript](https://github.com/SkriptLang
 
 | Requirement | Version |
 |-------------|---------|
-| PaperMC | 1.21.7+ |
+| PaperMC | 1.21+ |
 | Skript | 2.15+ |
 | Java | 21+ |
 
@@ -102,3 +102,8 @@ set {_git} to git of {_repo}
 ## License
 
 SkGit is licensed under the [MIT License](https://github.com/ryanpeng69/SkGit/blob/main/LICENSE).
+
+## Continue Reading
+- **[Configuration](Configuration)** - Configuring credentials, logging, and error handling
+- **[Syntax Comparison](Syntax-Comparison)** - Comparison charts for commonly confused syntaxes (stash, checkout, reset, pull, branches, remotes, git status types)
+- **[FAQ & Troubleshooting](FAQ)** - Common issues and solutions
